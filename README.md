@@ -1,4 +1,4 @@
-# Powder Run — 滑雪大冒险
+# Powder Run
 
 An endless downhill snowboarding game: carve down an infinite slope, dodge pine trees and cabins, and chase a high score as your speed ramps up. Built with React, TypeScript, Three.js, and Vite (via `rolldown-vite`), and runs cross-platform with automatic PC/mobile input detection (keyboard/mouse on desktop, drag joystick on touch).
 
